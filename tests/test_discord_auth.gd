@@ -12,7 +12,7 @@ func test_discord_auth_rejects_empty_token() -> void:
 		return
 	var result = discord.call("authenticate_with_server", "http://127.0.0.1:8080/v1/auth/discord", "", 1)
 	if result == null:
-		fail("authenticate_with_server returned null")
+		assert_true(false, "authenticate_with_server returned null")
 		return
 	assert_false(result.call("is_success"))
 	assert_false(String(result.call("get_error_message")).is_empty())
@@ -55,7 +55,7 @@ func test_discord_auth_live_round_trip() -> void:
 	var token: String = discord.call("get_access_token")
 	var result = discord.call("authenticate_with_server", auth_url, token, client_id)
 	if result == null:
-		fail("authenticate_with_server returned null")
+		assert_true(false, "authenticate_with_server returned null")
 		return
 	assert_true(result.call("is_success"))
 	assert_false(String(result.call("get_jwt")).is_empty())
