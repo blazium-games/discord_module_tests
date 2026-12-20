@@ -1,5 +1,25 @@
 # discord_module_tests
 
+<p align="center"><img src=".github/readme/card.png" width="100%" alt="Discord Social SDK module tests for Blazium Engine"></p>
+
+**Discord Social SDK:** Discord's Social SDK in the engine: sign-in, rich presence, friends, invites and lobbies.
+
+Main classes: `Discord`, `DiscordAuthResult`.
+
+## Watch it run
+
+<a href="https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-discord-walkthrough.mp4"><img src=".github/readme/results.png" width="100%" alt="The Discord Social SDK tests running on Blazium 0.9.83"></a>
+
+Recorded on 2026-12-19 with the released Blazium 0.9.83 editor for Windows (Godot 4.8 line): **6 tests, 5 checks, none failing.** [Watch the walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-discord-walkthrough.mp4) (27 s). It shows the test files, the code of one test and the real run, with nothing typed by hand.
+
+Run the same tests yourself from this folder:
+
+```bash
+blazium --headless --path . -s run_tests.gd
+```
+
+Read more: [Discord Social SDK on the Blazium blog](https://blazium.app/news/discord-social-sdk-module).
+
 Autowork integration tests for the native Blazium [`discord_module`](https://github.com/blazium-games/blazium/tree/blazium-dev/modules/discord_module).
 
 Live Discord Partner SDK scenarios are gated on environment variables so CI and local clones can run smoke tests without credentials or a Discord client.
